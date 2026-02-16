@@ -1,0 +1,51 @@
+{
+  "class": "Miner (MIN)",
+  "level_range": "90-100",
+  "expansion": "Dawntrail (7.0)",
+  "method": "Collectable turn-ins to Collectable Appraiser",
+  "items": [
+    {
+      "id": 43917,
+      "name": "Rarefied Raw Ihuykanite",
+      "level": 91,
+      "quantity": 99,
+      "zone": "Kozama'uka",
+      "coords": "X:37, Y:21",
+      "type": "Normal Node",
+      "note": "For levels 90-93. Less efficient than unspoiled collectables but available anytime."
+    },
+    {
+      "id": 43919,
+      "name": "Rarefied Raw Dark Amber",
+      "level": 93,
+      "quantity": 50,
+      "zone": "Kozama'uka",
+      "coords": "X:7, Y:7",
+      "time": "10:00 AM/PM ET",
+      "type": "Unspoiled Node",
+      "note": "Primary collectable for levels 93-96. ~1.6M XP per turn-in."
+    },
+    {
+      "id": 43920,
+      "name": "Rarefied Titanium Gold Ore",
+      "level": 96,
+      "quantity": 40,
+      "zone": "Shaaloani",
+      "coords": "X:9.2, Y:24.2",
+      "time": "8:00 AM/PM ET",
+      "type": "Unspoiled Node",
+      "note": "Primary collectable for levels 96-98. ~1.66M XP per turn-in."
+    },
+    {
+      "id": 44233,
+      "name": "Rarefied White Gold Ore",
+      "level": 98,
+      "quantity": 40,
+      "zone": "Heritage Found",
+      "coords": "X:34.6, Y:8.3",
+      "time": "4:00 AM/PM ET",
+      "type": "Unspoiled Node",
+      "note": "Primary collectable for levels 98-100. ~1.67M XP per turn-in."
+    }
+  ]
+}

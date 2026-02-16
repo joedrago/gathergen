@@ -1,0 +1,61 @@
+{
+  "class": "Fisher (FSH)",
+  "level_range": "90-100",
+  "expansion": "Dawntrail (7.0)",
+  "method": "Collectable turn-ins to Collectable Appraiser",
+  "items": [
+    {
+      "id": 43682,
+      "name": "Zorlortor",
+      "level": 91,
+      "quantity": 99,
+      "zone": "Chirwagur Lake, Urqopacha",
+      "coords": "X:21.1, Y:36.7",
+      "bait": "Silkmoth Pupa",
+      "type": "Purple Scrip Collectable",
+      "note": "For levels 90-92. Catch with Collect active."
+    },
+    {
+      "id": 43694,
+      "name": "Plattershell",
+      "level": 92,
+      "quantity": 50,
+      "zone": "Waters Hanu, Kozama'uka",
+      "bait": "Honeybee",
+      "type": "Purple Scrip Collectable",
+      "note": "For levels 92-94."
+    },
+    {
+      "id": 43722,
+      "name": "Mirror Carp",
+      "level": 94,
+      "quantity": 40,
+      "zone": "Yak Awak Tsoly, Yak T'el",
+      "coords": "X:19.1, Y:9.1",
+      "bait": "Popper Lure",
+      "type": "Purple Scrip Collectable",
+      "note": "For levels 94-96."
+    },
+    {
+      "id": 43741,
+      "name": "Glittergill",
+      "level": 96,
+      "quantity": 40,
+      "zone": "Sapsweet Cenote, Yak T'el",
+      "bait": "Versatile Lure",
+      "type": "Purple Scrip Collectable",
+      "note": "For levels 96-98. Low collectability threshold (56+) makes it easy."
+    },
+    {
+      "id": 43755,
+      "name": "Toari Sucker",
+      "level": 98,
+      "quantity": 40,
+      "zone": "Lake Toari, Shaaloani",
+      "coords": "X:31, Y:13",
+      "bait": "Popper Lure",
+      "type": "Purple Scrip Collectable",
+      "note": "For levels 98-100."
+    }
+  ]
+}

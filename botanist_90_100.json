@@ -1,0 +1,51 @@
+{
+  "class": "Botanist (BTN)",
+  "level_range": "90-100",
+  "expansion": "Dawntrail (7.0)",
+  "method": "Collectable turn-ins to Collectable Appraiser",
+  "items": [
+    {
+      "id": 43924,
+      "name": "Rarefied Kozama'uka Chamomile",
+      "level": 91,
+      "quantity": 99,
+      "zone": "Kozama'uka",
+      "coords": "X:27, Y:25",
+      "type": "Normal Node",
+      "note": "For levels 90-93. Less efficient than unspoiled collectables but available anytime."
+    },
+    {
+      "id": 43926,
+      "name": "Rarefied Mountain Flax",
+      "level": 93,
+      "quantity": 50,
+      "zone": "Urqopacha",
+      "coords": "X:5.8, Y:23.7",
+      "time": "12:00 AM/PM ET",
+      "type": "Unspoiled Node",
+      "note": "Primary collectable for levels 93-96. ~1.6M XP per turn-in."
+    },
+    {
+      "id": 43927,
+      "name": "Rarefied Sweet Kukuru Bean",
+      "level": 96,
+      "quantity": 40,
+      "zone": "Yak T'el",
+      "coords": "X:36.8, Y:34.8",
+      "time": "2:00 AM/PM ET",
+      "type": "Unspoiled Node",
+      "note": "Primary collectable for levels 96-98. ~1.66M XP per turn-in."
+    },
+    {
+      "id": 44234,
+      "name": "Rarefied Acacia Bark",
+      "level": 98,
+      "quantity": 40,
+      "zone": "Shaaloani",
+      "coords": "X:31.5, Y:20.5",
+      "time": "6:00 AM/PM ET",
+      "type": "Unspoiled Node",
+      "note": "Primary collectable for levels 98-100. ~1.67M XP per turn-in."
+    }
+  ]
+}
