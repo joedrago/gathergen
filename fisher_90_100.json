@@ -12,6 +12,8 @@
       "zone": "Chirwagur Lake, Urqopacha",
       "coords": "X:21.1, Y:36.7",
       "bait": "Silkmoth Pupa",
+      "bait_id": 43851,
+      "bait_type": "consumable",
       "type": "Purple Scrip Collectable",
       "note": "For levels 90-92. Catch with Collect active."
     },
@@ -22,6 +24,8 @@
       "quantity": 50,
       "zone": "Waters Hanu, Kozama'uka",
       "bait": "Honeybee",
+      "bait_id": 43852,
+      "bait_type": "consumable",
       "type": "Purple Scrip Collectable",
       "note": "For levels 92-94."
     },
@@ -33,6 +37,8 @@
       "zone": "Yak Awak Tsoly, Yak T'el",
       "coords": "X:19.1, Y:9.1",
       "bait": "Popper Lure",
+      "bait_id": 43855,
+      "bait_type": "lure",
       "type": "Purple Scrip Collectable",
       "note": "For levels 94-96."
     },
@@ -43,6 +49,8 @@
       "quantity": 40,
       "zone": "Sapsweet Cenote, Yak T'el",
       "bait": "Versatile Lure",
+      "bait_id": 29717,
+      "bait_type": "lure",
       "type": "Purple Scrip Collectable",
       "note": "For levels 96-98. Low collectability threshold (56+) makes it easy."
     },
@@ -54,6 +62,8 @@
       "zone": "Lake Toari, Shaaloani",
       "coords": "X:31, Y:13",
       "bait": "Popper Lure",
+      "bait_id": 43855,
+      "bait_type": "lure",
       "type": "Purple Scrip Collectable",
       "note": "For levels 98-100."
     }

@@ -1,0 +1,38 @@
+Fisher Bait Shopping List
+========================================
+
+Buy these BEFORE starting the fisher auto-gather list.
+GatherBuddy Reborn selects the correct bait automatically,
+but you must have it in your inventory.
+
+--- CONSUMABLE BAIT (used up per cast) ---
+
+  Silkmoth Pupa (Item ID: 43851)
+    Recommended qty: 297+
+    Used for: Zorlortor (x99)
+    Note: Consumed on each cast. Not every cast will hook
+          your target fish, so buy extra. 3x fish qty is safe.
+
+  Honeybee (Item ID: 43852)
+    Recommended qty: 150+
+    Used for: Plattershell (x50)
+    Note: Consumed on each cast. Not every cast will hook
+          your target fish, so buy extra. 3x fish qty is safe.
+
+--- LURES (reusable, buy 1 each) ---
+
+  Popper Lure (Item ID: 43855)
+    Recommended qty: 1
+    Used for: Mirror Carp (x40), Toari Sucker (x40)
+
+  Versatile Lure (Item ID: 29717)
+    Recommended qty: 1
+    Used for: Glittergill (x40)
+
+--- WHERE TO BUY ---
+
+  All Dawntrail bait/lures can be purchased from:
+  - Jig vendor in Tuliyollal (main hub)
+  - Tackle vendors in major cities
+  The Versatile Lure is from an earlier expansion and is
+  sold by tackle vendors in Ul'dah, Limsa Lominsa, etc.

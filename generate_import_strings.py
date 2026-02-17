@@ -160,6 +160,8 @@ fisher_items = [
         "zone": "Chirwagur Lake, Urqopacha",
         "coords": "X:21.1, Y:36.7",
         "bait": "Silkmoth Pupa",
+        "bait_id": 43851,
+        "bait_type": "consumable",
         "type": "Purple Scrip Collectable",
         "note": "For levels 90-92. Catch with Collect active.",
     },
@@ -170,6 +172,8 @@ fisher_items = [
         "quantity": 50,
         "zone": "Waters Hanu, Kozama'uka",
         "bait": "Honeybee",
+        "bait_id": 43852,
+        "bait_type": "consumable",
         "type": "Purple Scrip Collectable",
         "note": "For levels 92-94.",
     },
@@ -181,6 +185,8 @@ fisher_items = [
         "zone": "Yak Awak Tsoly, Yak T'el",
         "coords": "X:19.1, Y:9.1",
         "bait": "Popper Lure",
+        "bait_id": 43855,
+        "bait_type": "lure",
         "type": "Purple Scrip Collectable",
         "note": "For levels 94-96.",
     },
@@ -191,6 +197,8 @@ fisher_items = [
         "quantity": 40,
         "zone": "Sapsweet Cenote, Yak T'el",
         "bait": "Versatile Lure",
+        "bait_id": 29717,
+        "bait_type": "lure",
         "type": "Purple Scrip Collectable",
         "note": "For levels 96-98. Low collectability threshold (56+) makes it easy.",
     },
@@ -202,6 +210,8 @@ fisher_items = [
         "zone": "Lake Toari, Shaaloani",
         "coords": "X:31, Y:13",
         "bait": "Popper Lure",
+        "bait_id": 43855,
+        "bait_type": "lure",
         "type": "Purple Scrip Collectable",
         "note": "For levels 98-100.",
     },
@@ -226,6 +236,74 @@ def write_import_string(filename: str, import_str: str):
     path = os.path.join(OUTPUT_DIR, filename)
     with open(path, "w") as f:
         f.write(import_str)
+    print(f"  Written: {path}")
+
+
+def write_bait_shopping_list(filename: str, items: list[dict]):
+    """Generate a bait shopping list for fisher collectables."""
+    path = os.path.join(OUTPUT_DIR, filename)
+    consumable_baits = {}
+    lure_baits = {}
+
+    for item in items:
+        bait_name = item["bait"]
+        bait_id = item.get("bait_id", "???")
+        bait_type = item.get("bait_type", "unknown")
+        fish_name = item["name"]
+        fish_qty = item["quantity"]
+
+        if bait_type == "lure":
+            if bait_name not in lure_baits:
+                lure_baits[bait_name] = {"id": bait_id, "fish": []}
+            lure_baits[bait_name]["fish"].append(f"{fish_name} (x{fish_qty})")
+        else:
+            if bait_name not in consumable_baits:
+                consumable_baits[bait_name] = {"id": bait_id, "fish": [], "total_fish_qty": 0}
+            consumable_baits[bait_name]["fish"].append(f"{fish_name} (x{fish_qty})")
+            consumable_baits[bait_name]["total_fish_qty"] += fish_qty
+
+    lines = []
+    lines.append("Fisher Bait Shopping List")
+    lines.append("=" * 40)
+    lines.append("")
+    lines.append("Buy these BEFORE starting the fisher auto-gather list.")
+    lines.append("GatherBuddy Reborn selects the correct bait automatically,")
+    lines.append("but you must have it in your inventory.")
+    lines.append("")
+
+    if consumable_baits:
+        lines.append("--- CONSUMABLE BAIT (used up per cast) ---")
+        lines.append("")
+        for name, info in consumable_baits.items():
+            # Recommend ~3x fish quantity to account for non-target catches
+            recommended = info["total_fish_qty"] * 3
+            lines.append(f"  {name} (Item ID: {info['id']})")
+            lines.append(f"    Recommended qty: {recommended}+")
+            lines.append(f"    Used for: {', '.join(info['fish'])}")
+            lines.append(f"    Note: Consumed on each cast. Not every cast will hook")
+            lines.append(f"          your target fish, so buy extra. 3x fish qty is safe.")
+            lines.append("")
+
+    if lure_baits:
+        lines.append("--- LURES (reusable, buy 1 each) ---")
+        lines.append("")
+        for name, info in lure_baits.items():
+            lines.append(f"  {name} (Item ID: {info['id']})")
+            lines.append(f"    Recommended qty: 1")
+            lines.append(f"    Used for: {', '.join(info['fish'])}")
+            lines.append("")
+
+    lines.append("--- WHERE TO BUY ---")
+    lines.append("")
+    lines.append("  All Dawntrail bait/lures can be purchased from:")
+    lines.append("  - Jig vendor in Tuliyollal (main hub)")
+    lines.append("  - Tackle vendors in major cities")
+    lines.append("  The Versatile Lure is from an earlier expansion and is")
+    lines.append("  sold by tackle vendors in Ul'dah, Limsa Lominsa, etc.")
+    lines.append("")
+
+    with open(path, "w") as f:
+        f.write("\n".join(lines))
     print(f"  Written: {path}")
 
 
@@ -261,6 +339,7 @@ def main():
         fisher_items,
     )
     write_import_string("fisher_90_100_import.txt", fisher_str)
+    write_bait_shopping_list("fisher_bait_shopping_list.txt", fisher_items)
 
     print("\nDone! Import the .txt files into GatherBuddy Reborn via clipboard.")
     print("(Copy file contents -> In-game: Auto-Gather tab -> Copy button imports from clipboard)")
